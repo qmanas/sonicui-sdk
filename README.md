@@ -1,5 +1,8 @@
 # 🎵 SonicUI SDK: Web3 Music & DeFi Kit
 
+> **[Component Library]**
+> *A self-contained collection of React 18 components focused on decentralized audio marketplace interfaces (players, virtualized grids, wallet connection wrappers).*
+
 A modern React component library for decentralized music marketplaces. Provides accessible building blocks for audio platforms.
 
 - ⚙️ **Modern React Patterns**: Optimized components using controlled state and performance-conscious renders.
